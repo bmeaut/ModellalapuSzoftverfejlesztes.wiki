@@ -4,7 +4,7 @@
 
 ## 1. hét
 
-*Előadás:* [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/presentations/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA1.pdf)
+*Előadás:* **Bevezetés - Miért? Miről? Hogyan?** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/presentations/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA1.pdf)
 
 *Gyakorlat:* Meghívott előadók.
 * **Alois Zoitl**​ **(JKU, LIT Cyber-Physical Systems Lab):** _Modeling distributed production control systems with IEC 61499 and Eclipse 4diac – Taming the control software dragon!_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/presentations/guest/AloisZoitl_IEC61499.pdf)
