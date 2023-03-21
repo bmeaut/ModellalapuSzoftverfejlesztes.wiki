@@ -15,3 +15,7 @@
 * **Alois Zoitl**​ **(JKU, LIT Cyber-Physical Systems Lab):**<br> _Modeling distributed production control systems with IEC 61499 and Eclipse 4diac – Taming the control software dragon!_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/AloisZoitl_IEC61499.pdf)
 * **Ráth István** **(IncQuery Labs):**<br> ​ _Modellezéssel Budapestről a Marsig, avagy hogyan lehet egy BME spinoff a NASA JPL beszállítója_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/Budapest-to-Mars_IncQuery-JPL-2023.pdf)
 * **Simon Balázs (BME, IIT):​**<br> _Szöveges DSL-ek az iparban – Vasúti biztosítóberendezések és elosztott szolgáltatások_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/SimonBalazs_Xtext-A-Gyakorlatban.pdf)
+
+## *2. Gyakorlat:* **Fordítók a gyakorlatban** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_02/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY02.pdf)
+* **Roslyn - Compiler as a Service** ([segédanyagok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_02/Roslyn))
+* **MPS - Nyelvtervezés projekciós szerkesztő környezetben** ([segédanyagok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_02/mps))
