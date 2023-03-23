@@ -8,6 +8,8 @@
 
 ## **3. Előadás: Lexikai elemzés, reguláris kifejezések, formális nyelvek** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA3.pdf)
 
+## **4. Előadás: Szintaktikai elemzés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA4.pdf)
+
 <br><br>
 # Gyakorlatok
 
