@@ -10,6 +10,9 @@
 
 ## **4. Előadás: Szintaktikai elemzés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA4.pdf)
 
+## **5. Előadás: Szemantikai elemzés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA5.pdf)
+
+
 <br><br>
 # Gyakorlatok
 
