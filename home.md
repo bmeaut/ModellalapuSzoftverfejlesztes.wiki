@@ -1,4 +1,4 @@
-# Modellalapú Szoftverfejlesztés tárgy wiki oldala.
+# Modellalapú Szoftverfejlesztés tárgy wiki oldala
 
 # Előadások
 
