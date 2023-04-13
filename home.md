@@ -27,3 +27,6 @@
 
 ## *3. Gyakorlat:* **Szöveges DSL fejlesztése** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_03/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY03_diasor.pdf)
 * **ANTLR parser generátor megismerése és használata** ([útmutató](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_03/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY03_utmutato.pdf)) ([anyagok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_03))
+
+## *4. Gyakorlat:* **IDE támogatás szöveges DSL-ekhez** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_03/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY04_diasor.pdf)
+* **ANTLR parser generátor megismerése és használata** ([útmutató](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_04/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY04_utmutato.pdf)) ([anyagok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_04))
