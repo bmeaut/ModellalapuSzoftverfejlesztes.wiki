@@ -33,4 +33,5 @@
 
 ## *4. Gyakorlat:* **IDE támogatás szöveges DSL-ekhez** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_04/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY04_diasor.pdf)
 * **Útmutató és segédanyagok** ([útmutató]
-(https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_04/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY04_utmutato.pdf)) ([anyagok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_04))
+(https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_04/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY04_utmutato.pdf)) 
+ ([anyagok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_04))
