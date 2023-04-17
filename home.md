@@ -12,6 +12,9 @@
 
 ## **5. Előadás: Szemantikai elemzés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA5.pdf)
 
+## **6. Előadás: Transzformáció és optimalizáció** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA6.pdf)
+
+## **7. Előadás: Optimalizáció, obfuszkáció és kódgenerálás** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA7.pdf)
 
 <br><br>
 # Gyakorlatok
