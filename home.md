@@ -34,3 +34,7 @@
 ## *4. Gyakorlat:* **IDE támogatás szöveges DSL-ekhez** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_04/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY04_diasor.pdf)
 * **Útmutató és segédanyagok** ([útmutató](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_04/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY04_utmutato.pdf)) 
  ([anyagok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_04))
+
+# Számonkérések
+
+## Minta ZH [Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta.pdf)) [Megoldások](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta_Megoldasok.pdf)
