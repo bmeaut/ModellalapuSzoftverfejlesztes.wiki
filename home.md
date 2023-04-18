@@ -35,6 +35,9 @@
 * **Útmutató és segédanyagok** ([útmutató](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_04/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY04_utmutato.pdf)) 
  ([anyagok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_04))
 
+<br><br>
 # Számonkérések
 
-## Minta ZH [Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta.pdf)) [Megoldások](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta_Megoldasok.pdf)
+## Minta ZH 
+[Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta.pdf) 
+[Megoldások](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta_Megoldasok.pdf)
