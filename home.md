@@ -16,6 +16,9 @@
 
 ## **7. Előadás: Optimalizáció, obfuszkáció és kódgenerálás** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA7.pdf)
 
+## **8. Előadás: Vizuális modellek, UML Profile, Blockly, Metamodellezés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA8.pdf)
+
+
 <br><br>
 # Gyakorlatok
 
