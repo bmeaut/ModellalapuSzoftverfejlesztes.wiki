@@ -42,6 +42,9 @@
 * **Útmutató és segédanyagok** ([útmutató](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_05/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY05_utmutato.pdf)) 
  ([segédanyagok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_05))
 
+## *6. Gyakorlat:* **Gráfmintaillesztés, modelltranszformáció** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_06/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_GY06_diasor.pdf)
+* **Útmutatók és segédanyagok** ([segédanyagok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_06))
+
 <br><br>
 # Számonkérések
 
