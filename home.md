@@ -20,7 +20,7 @@
 
 ## **9. Előadás: Kényszerek (OCL), Szintaxis, Szemantika** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalapú%20szoftverfejlesztés_EA9.pdf)
 
-## **10. Előadás: Szabályalapú rendszerek, modelltranszformációk, Kódgenerálás** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalapú%20szoftverfejlesztés_EA10.pdf)
+## **10. Előadás: Szabályalapú rendszerek, Modelltranszformációk** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalapú%20szoftverfejlesztés_EA10.pdf)
 
 ## **11. Előadás: Gráfmintaillesztés, Gráftranszformáció** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalapú%20szoftverfejlesztés_EA11_Gráftrafo.pdf)
 
