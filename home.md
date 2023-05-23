@@ -18,6 +18,14 @@
 
 ## **8. Előadás: Vizuális modellek, UML Profile, Blockly, Metamodellezés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA8.pdf)
 
+## **9. Előadás: Kényszerek (OCL), Szintaxis, Szemantika** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalapú%20szoftverfejlesztés_EA9.pdf)
+
+## **10. Előadás: Szabályalapú rendszerek, modelltranszformációk, Kódgenerálás** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalapú%20szoftverfejlesztés_EA10.pdf)
+
+## **11. Előadás: Gráfmintaillesztés, Gráftranszformáció** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalapú%20szoftverfejlesztés_EA11_Gráftrafo.pdf)
+
+## **12. Előadás: Modellalapú fejlesztések, funkciómodellezés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalapú%20szoftverfejlesztés_EA12_MDSD.pdf)
+
 
 <br><br>
 # Gyakorlatok
