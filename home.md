@@ -26,6 +26,7 @@
 
 ## **12. Előadás: Modellalapú fejlesztések, funkciómodellezés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalapú%20szoftverfejlesztés_EA12_MDSD.pdf)
 
+## **12. Előadás: Összefoglalás, kitekintés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA13.pdf)
 
 <br><br>
 # Gyakorlatok
