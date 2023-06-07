@@ -60,3 +60,6 @@
 ## Minta ZH 
 [Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta.pdf) 
 [Megoldások](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta_Megoldasok.pdf)
+
+## Minta Vizsga 
+[Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_Vizsga_2023_A.pdf) 
