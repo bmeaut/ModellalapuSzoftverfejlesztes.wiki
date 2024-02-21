@@ -8,7 +8,7 @@
 # Gyakorlatok
 
 ## *1. Gyakorlat:* **Meghívott előadók**
-* **Debreceni Csaba** **(IncQuery Labs):**<br> ​ _Modellezéssel Budapestről a Marsig, avagy hogyan lehet egy BME spinoff a NASA JPL beszállítója_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/Budapest-to-Mars_IncQuery-JPL-2023.pdf)
+* **Debreceni Csaba** **(IncQuery Labs):**<br> ​ _Modellezéssel Budapestről a Marsig, avagy hogyan lehet egy BME spinoff a NASA JPL beszállítója_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/Budapest-to-Mars_IncQuery-JPL-2024.pdf)
 * **Simon Balázs (BME, IIT):​**<br> _Szöveges DSL-ek az iparban – Vasúti biztosítóberendezések és elosztott szolgáltatások_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/SimonBalazs_Xtext-A-Gyakorlatban.pdf)
 * **Theisz Zoltán**​ **(Thyssenkrupp):**<br> _Modellezés pragmatikus szemléletben_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/Theisz_ModellezesPragmatikusan.pdf)
 
