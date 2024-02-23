@@ -4,6 +4,9 @@
 
 ## **1. Előadás: Bevezetés - Miért? Miről? Hogyan?** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA01_2024.pdf)
 
+## **2. Előadás: Szöveges nyelvek** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA02_2024.pdf)
+
+
 <br><br>
 # Gyakorlatok
 
