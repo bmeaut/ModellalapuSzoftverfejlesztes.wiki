@@ -23,6 +23,9 @@
 <br><br>
 # Számonkérések
 
+## 1. házi feladat
+Hamarosan kikerül.
+
 ## Minta ZH 
 [Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta.pdf) 
 [Megoldások](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta_Megoldasok.pdf)
