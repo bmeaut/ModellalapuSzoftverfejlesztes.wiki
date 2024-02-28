@@ -24,7 +24,7 @@
 # Számonkérések
 
 ## 1. házi feladat
-Hamarosan kikerül.
+A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/homework/homework_01) található útmutató alapján a StateModel nyelv nyelvtanának elkészítése ANTLR segítségével. **Határidő: 2024.03.13 23:59**
 
 ## Minta ZH 
 [Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta.pdf) 
