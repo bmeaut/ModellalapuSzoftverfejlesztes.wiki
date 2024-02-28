@@ -15,6 +15,10 @@
 * **Simon Balázs (BME, IIT):​**<br> _Szöveges DSL-ek az iparban – Vasúti biztosítóberendezések és elosztott szolgáltatások_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/SimonBalazs_Xtext-A-Gyakorlatban.pdf)
 * **Theisz Zoltán**​ **(Thyssenkrupp):**<br> _Modellezés pragmatikus szemléletben_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/Theisz_ModellezesPragmatikusan.pdf)
 
+## *2. Gyakorlat:* **ANTLR - lexikai és szintaktikai elemzés**
+* Az ANTLR parser generátor működésének megismerése, a lexikai és szintaktikai elemzés gyakorlati használata.
+* Egy kezdetleges, prototípus programozási nyelv (TinyScript) alapjainak elkészítése.
+* A gyakorlat anyagai [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_02) találhatók.
 
 <br><br>
 # Számonkérések
