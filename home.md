@@ -6,6 +6,11 @@
 
 ## **2. Előadás: Szöveges nyelvek** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA02_2024.pdf)
 
+## **3. Előadás: Szintaktikai elemzés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA03_2024.pdf)
+
+## **4. Előadás: Szemantikai elemzés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA04_2024.pdf)
+
+## **5. Előadás: Transzformáció, optimalizálás** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA05_2024.pdf)
 
 <br><br>
 # Gyakorlatok
