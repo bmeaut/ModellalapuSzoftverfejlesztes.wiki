@@ -25,11 +25,21 @@
 * Egy kezdetleges, prototípus programozási nyelv (TinyScript) alapjainak elkészítése.
 * A gyakorlat anyagai [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_02) találhatók.
 
+## *3. Gyakorlat:* **Szöveges DSL-ek IDE támogatása Xcore, Xtext és Xtend segítségével**
+* Egy állapotgép-leíró DSL-hez metamodell készítése Xcore segítségével.
+* Az állapotgép-leíró DSL-hez fordító készítése Xtext segítségével.
+* Az állapotgép-leíró DSL-hez kódgenerátor készítése Xtend segítségével.
+* A gyakorlat anyagai [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_03) találhatók.
+
 <br><br>
 # Számonkérések
 
 ## 1. házi feladat
-A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/homework/homework_01) található útmutató alapján a StateModel nyelv nyelvtanának elkészítése ANTLR segítségével. **Határidő: 2024.03.13 23:59**
+A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/homework/homework_01) található útmutató alapján a StateModel nyelv nyelvtanának elkészítése ANTLR segítségével. **Határidő: 2024.03.13. 23:59**
+
+## 2. házi feladat
+A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/homework/homework_02) található útmutató alapján a StateMachine nyelv kiterjesztése egész típusú mezők támogatásával. **Határidő: 2024.03.27. 23:59**
+
 
 ## Minta ZH 
 [Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta.pdf) 
