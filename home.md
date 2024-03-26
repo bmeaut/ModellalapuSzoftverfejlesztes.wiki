@@ -12,6 +12,10 @@
 
 ## **5. Előadás: Transzformáció, optimalizálás** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA05_2024.pdf)
 
+## **6. Előadás: Kódgenerálás** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA06_2024.pdf)
+
+## **7. Előadás: Grafikus (vizuális) modellezési nyelvek** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA07_2024.pdf)
+
 <br><br>
 # Gyakorlatok
 
