@@ -44,6 +44,9 @@ A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/
 ## 2. házi feladat
 A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/homework/homework_02) található útmutató alapján a StateMachine nyelv kiterjesztése egész típusú mezők támogatásával. **Határidő: 2024.03.27. 23:59**
 
+## 3. házi feladat
+A feladat két részből áll, [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/homework/homework_03) találhatók. Az ANTLR feladat során egy StringTemplate alapú kódgenerátort kell kiegészíteni, míg az LLVM feladat során egy kapott kódrészletet kell optimalizálni. **Határidő: 2024.04.10. 23:59**
+
 
 ## Minta ZH 
 [Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta.pdf) 
