@@ -35,6 +35,12 @@
 * Az állapotgép-leíró DSL-hez kódgenerátor készítése Xtend segítségével.
 * A gyakorlat anyagai [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_03) találhatók.
 
+## *4. Gyakorlat:* **ANTLR (szemantikai elemzés és kódgenerálás), LLVM, Roslyn**
+* Szemantikai elemzés és kódgenerálás ANTLR és StringTemplate segítségével.
+* LLVM platform megismerése, optimalizáció LLVM segítségével.
+* Roslyn - Compiler as a Service (CaaS) architektúra.
+* A gyakorlat anyagai [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_04) találhatók.
+
 <br><br>
 # Számonkérések
 
