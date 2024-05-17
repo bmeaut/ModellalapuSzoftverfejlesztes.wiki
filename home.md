@@ -16,6 +16,16 @@
 
 ## **7. Előadás: Grafikus (vizuális) modellezési nyelvek** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA07_2024.pdf)
 
+## **8. Előadás: Szintaxis és Szemantika** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA08_2024.pdf)
+
+## **9. Előadás: Modelltranszformáció** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA09_2024.pdf)
+
+## **10. Előadás: Gráfmintaillesztés, Gráftranszformáció** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA10_2024.pdf)
+
+## **11. Előadás: Modellalapú fejlesztések** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA11_2024.pdf)
+
+## **12. Előadás: Modellalapú tesztelés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA12_2024.pdf)
+
 <br><br>
 # Gyakorlatok
 
