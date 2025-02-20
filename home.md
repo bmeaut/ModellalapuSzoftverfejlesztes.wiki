@@ -10,9 +10,9 @@
 # Gyakorlatok
 
 ## *1. Gyakorlat:* **Meghívott előadók**
-* **Kulcsár Géza** **(IncQuery Labs):**<br> ​ _Modellezéssel Budapestről a Marsig, avagy hogyan lehet egy BME spinoff a NASA JPL beszállítója_ 
+* **Kulcsár Géza** **(IncQuery Labs):**<br> ​ _Modellezéssel Budapestről a Marsig, avagy hogyan lehet egy BME spinoff a NASA JPL beszállítója_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_01/Budapest-to-Mars_IncQuery-JPL-2025.pdf)
 * **Theisz Zoltán**​ **(Thyssenkrupp):**<br> _Modellezés az autóiparban_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/Modeling_in_Automotive_Industry.pdf)
-* **Vörös András (BME, MIT):​**<br> _Szöveges DSL-ek az iparban – Vasúti biztosítóberendezések és elosztott szolgáltatások_ 
+* **Vörös András (BME, MIT):​**<br> _Szöveges DSL-ek az iparban – Vasúti biztosítóberendezések és elosztott szolgáltatások_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_01/mdsd-prolan-formalis-verifikacio.pdf)
 
 ## Minta ZH 
 [Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta.pdf) 
