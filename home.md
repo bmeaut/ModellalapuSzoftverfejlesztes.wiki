@@ -22,6 +22,11 @@
 [Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_Vizsga_2023_A.pdf) 
 
 <br><br>
+# Számonkérések
+## 1. házi feladat
+A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/homework/homework_01/README.md) található útmutató alapján a StateModel nyelvtanának elkészítése ANTLR segítségével. **Határidő: 2025.03.13 23:59**
+
+<br><br>
 # Archív
 ## 2023
 [Előadások](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/archive/lectures_2023.zip) 
