@@ -20,10 +20,10 @@
 * **Theisz Zoltán**​ **(Thyssenkrupp):**<br> _Modellezés az autóiparban_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/practice/practice_01/Modeling_in_Automotive_Industry.pdf)
 * **Vörös András (BME, MIT):​**<br> _Szöveges DSL-ek az iparban – Vasúti biztosítóberendezések és elosztott szolgáltatások_ [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_01/mdsd-prolan-formalis-verifikacio.pdf)
 
-## *3. Gyakorlat:* **IDE támogatás készítése egy állapotgép-leíró nyelvhez**
-[Előkészítés](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_03/GY3-Xtext-Projektek.pdf) 
-[Útmutató](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/practice/practice_03/GY3-Xtext-Utmutato.pdf) 
-[Forráskódok](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_03/sources) 
+## *2. Gyakorlat:* **ANTLR - lexikai és szintaktikai elemzés**
+* Az ANTLR parser generátor működésének megismerése, a lexikai és szintaktikai elemzés gyakorlati használata.
+* Egy kezdetleges, prototípus programozási nyelv (TinyScript) alapjainak elkészítése.
+* A gyakorlat anyagai [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/tree/master/practice/practice_02) találhatók.
 
 ## Minta ZH 
 [Feladatsor](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/additional/tests/Modellalapu_ZH_2023_Minta.pdf) 
@@ -38,7 +38,7 @@
 A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/homework/homework_01/README.md) található útmutató alapján a StateModel nyelvtanának elkészítése ANTLR segítségével. **Határidő: 2025.03.13 23:59**
 
 ## 2. házi feladat
-A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/homework/homework_02/README.md) található útmutató alapján egy állapotgép-leíró nyelvhez IDE támogatás készítése. **Határidő: 2025.03.27 23:59**
+A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/homework/homework_02/README.md) található útmutató alapján egy állapotgép leíró nyelvhez IDE támogatás készítése. **Határidő: 2025.03.27 23:59**
 
 <br><br>
 # Archív
