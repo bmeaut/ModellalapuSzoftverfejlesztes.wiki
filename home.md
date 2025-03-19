@@ -6,6 +6,12 @@
 
 ## **2. Előadás: Szöveges nyelvek** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA02_2025.pdf)
 
+## **3. Előadás: Szintaktikai elemzés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA03_2025.pdf)
+
+## **4. Előadás: Szemantikai elemzés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA04_2025.pdf)
+
+## **5. Előadás: Transzformáció, optimalizálás** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA05_2025.pdf)
+
 <br><br>
 # Gyakorlatok
 
@@ -25,6 +31,9 @@
 # Számonkérések
 ## 1. házi feladat
 A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/homework/homework_01/README.md) található útmutató alapján a StateModel nyelvtanának elkészítése ANTLR segítségével. **Határidő: 2025.03.13 23:59**
+
+## 2. házi feladat
+A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/homework/homework_02/README.md) található útmutató alapján egy állapotgép leíró nyelvhez IDE támogatás készítése. **Határidő: 2025.03.27 23:59**
 
 <br><br>
 # Archív
