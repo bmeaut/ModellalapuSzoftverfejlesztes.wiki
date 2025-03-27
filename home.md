@@ -12,6 +12,10 @@
 
 ## **5. Előadás: Transzformáció, optimalizálás** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA05_2025.pdf)
 
+## **6. Előadás: Optimalizálás, kódgenerálás, editorok** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA06_2025.pdf)
+
+## **7. Előadás: Vizuális nyelvek, UML Profile, Blockly, Metamodellezés** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA07_2025.pdf)
+
 <br><br>
 # Gyakorlatok
 
