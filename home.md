@@ -44,6 +44,9 @@ A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/
 ## 2. házi feladat
 A feladat az [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/homework/homework_02/README.md) található útmutató alapján egy állapotgép leíró nyelvhez IDE támogatás készítése. **Határidő: 2025.03.27 23:59**
 
+## 3. házi feladat
+A feladat két részből áll, az útmutatók [itt](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/blob/master/homework/homework_03/README.md) találhatók. Az ANTLR feladat során egy StringTemplate alapú kódgenerátort kell kiegészíteni, míg az LLVM feladat során egy kapott kódrészletet kell optimalizálni. **Határidő: 2025.04.10 23:59**
+
 <br><br>
 # Archív
 ## 2023
