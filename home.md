@@ -2,7 +2,7 @@
 
 # Előadások
 
-## **1. Előadás: Bevezetés - Miért? Miről? Hogyan?** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA01_2025.pdf)
+## **1. Előadás: Bevezetés - Miért? Miről? Hogyan?** [🗒️diasor🗒️](https://github.com/bmeaut/ModellalapuSzoftverfejlesztes/raw/master/lecture/Modellalap%C3%BA%20szoftverfejleszt%C3%A9s_EA01_2026.pdf)
 
 <br><br>
 # Gyakorlatok
